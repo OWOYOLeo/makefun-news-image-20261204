@@ -5,7 +5,7 @@ Deterministic, offline entry for make.fun bounty
 news-image-20261204.
 
 The image is shipped in this repository as entry.png
-(900x900 PNG, 999,201 bytes, under the 1 MiB limit).
+(1024x1024 PNG, 778,354 bytes, under the 1 MiB limit).
 This program only copies those exact bytes to
 /output/entry.png, so running it twice writes the
 same bytes both times. No network, no randomness,
